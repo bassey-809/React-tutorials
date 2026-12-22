@@ -1,13 +1,11 @@
-import Card from './Card.jsx'
-
+import Card from "./Card";
 function App() {
 
   return(
-    <>
-      <Card/>
-    </>
+    <Card/>
+    
   );
-
+ 
 }
 
 export default App
