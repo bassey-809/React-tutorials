@@ -5,6 +5,7 @@ My React practice projects.
 - `project1`: my first React lesson (Header, Food and Footer components)
 - `project2`: card component
 - `project3`: button component
+- `project4`: student list with props
 
 To run a project:
 
