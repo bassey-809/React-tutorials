@@ -6,6 +6,7 @@ My React practice projects.
 - `project2`: card component
 - `project3`: button component
 - `project4`: student list with props
+- `project5`: user greeting with conditional rendering
 
 To run a project:
 
